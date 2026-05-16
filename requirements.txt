@@ -1,0 +1,17 @@
+xai-sdk>=0.1.0
+moviepy
+ffmpeg-python
+google-api-python-client
+google-auth
+google-auth-oauthlib
+google-auth-httplib2
+python-dotenv
+pydantic
+tenacity
+edge-tts
+requests
+Pillow
+yt-dlp
+faster-whisper
+python-telegram-bot
+# For better TTS: elevenlabs (pip install elevenlabs) - uncomment if using
