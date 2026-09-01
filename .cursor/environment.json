@@ -1,0 +1,7 @@
+{
+  "name": "GrokYT Agent",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "install": "pip install --no-cache-dir -r requirements.txt"
+}
